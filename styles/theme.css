@@ -1,0 +1,37 @@
+/* Design tokens and helper classes used by the Edutek UI components. */
+:root {
+  --color-primary: #009ada;
+  --color-primary-20: #009ada33;
+  --color-secondary: #223a79;
+  --color-blue-1: #1cbbf2;
+  --color-blue-2: #f5f7fe;
+  --color-gray-1: #505050;
+  --color-gray-2: #e5e5e5;
+  --color-gray-3: #d9d9d9;
+  --color-gray-4: #ebe9f1;
+  --color-red-500: #ef4444;
+  --color-black50: #01010180;
+  --color-success: #28c76f;
+  --color-danger: rgb(239, 68, 68);
+  --color-gold: #987c4d;
+  --color-white-1: #fdfdfd;
+  --color-deactive: rgba(80, 80, 80, 0.5);
+}
+
+.card-shadow {
+  box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+  transition: all ease-in-out 200ms;
+}
+.card-shadow:hover {
+  box-shadow: rgba(0, 154, 218, 0.7) 0 4px 12px;
+}
+
+.background-gradient {
+  background: linear-gradient(to bottom, #b0e8ff 0%, var(--color-primary) 100%);
+}
+.background-primary {
+  background: var(--color-primary);
+}
+.background-secondary {
+  background: var(--color-secondary);
+}
